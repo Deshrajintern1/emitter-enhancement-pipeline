@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+folium
+joblib
+scipy
+geopandas
+shapely
+simplekml
+xgboost
+catboost
+lightgbm
+torch

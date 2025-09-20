@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="1">
+        <Placemark id="3">
+            <name>1</name>
+            <description>Freq: 854–899, PRI: 2000–2200, PW: 1.5, 1.9</description>
+            <Polygon id="2">
+                <outerBoundaryIs>
+                    <LinearRing id="4">
+                        <coordinates>19.932275407054373,-4.045623167567568,0.0 20.067724592945627,-4.045623167567568,0.0 20.067724592945627,-3.9104880324324327,0.0 19.932275407054373,-3.9104880324324327,0.0 19.932275407054373,-4.045623167567568,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="7">
+            <name>new_16</name>
+            <description>Freq: 1000–1997, PRI: 10–100, PW: 0.1–2.0</description>
+            <Polygon id="6">
+                <outerBoundaryIs>
+                    <LinearRing id="8">
+                        <coordinates>19.932275407054373,-4.1280880221130225,0.0 20.067724592945627,-4.1280880221130225,0.0 20.067724592945627,-3.9929528869778874,0.0 19.932275407054373,-3.9929528869778874,0.0 19.932275407054373,-4.1280880221130225,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="11">
+            <name>new_17</name>
+            <description>Freq: 1010–1997, PRI: 10–100, PW: 0.1–2.0</description>
+            <Polygon id="10">
+                <outerBoundaryIs>
+                    <LinearRing id="12">
+                        <coordinates>19.932275407054373,-3.96446471042471,0.0 20.067724592945627,-3.96446471042471,0.0 20.067724592945627,-3.829329575289575,0.0 19.932275407054373,-3.829329575289575,0.0 19.932275407054373,-3.96446471042471,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="15">
+            <name>new_18</name>
+            <description>Freq: 1006–2000, PRI: 10–100, PW: 0.1–2.0</description>
+            <Polygon id="14">
+                <outerBoundaryIs>
+                    <LinearRing id="16">
+                        <coordinates>19.932275407054373,-4.035193250627676,0.0 20.067724592945627,-4.035193250627676,0.0 20.067724592945627,-3.9000581154925413,0.0 19.932275407054373,-3.9000581154925413,0.0 19.932275407054373,-4.035193250627676,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="19">
+            <name>new_19</name>
+            <description>Freq: 1018–2000, PRI: 10–100, PW: 0.1–2.0</description>
+            <Polygon id="18">
+                <outerBoundaryIs>
+                    <LinearRing id="20">
+                        <coordinates>19.932275407054373,-4.084446812850587,0.0 20.067724592945627,-4.084446812850587,0.0 20.067724592945627,-3.9493116777154516,0.0 19.932275407054373,-3.9493116777154516,0.0 19.932275407054373,-4.084446812850587,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="23">
+            <name>new_20</name>
+            <description>Freq: 1008–1996, PRI: 10–100, PW: 0.1–2.0</description>
+            <Polygon id="22">
+                <outerBoundaryIs>
+                    <LinearRing id="24">
+                        <coordinates>19.932275407054373,-3.9864477935562688,0.0 20.067724592945627,-3.9864477935562688,0.0 20.067724592945627,-3.8513126584211337,0.0 19.932275407054373,-3.8513126584211337,0.0 19.932275407054373,-3.9864477935562688,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="27">
+            <name>new_21</name>
+            <description>Freq: 1001–1993, PRI: 10–100, PW: 0.1–2.0</description>
+            <Polygon id="26">
+                <outerBoundaryIs>
+                    <LinearRing id="28">
+                        <coordinates>19.932275407054373,-4.119771987457071,0.0 20.067724592945627,-4.119771987457071,0.0 20.067724592945627,-3.9846368523219358,0.0 19.932275407054373,-3.9846368523219358,0.0 19.932275407054373,-4.119771987457071,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="31">
+            <name>new_22</name>
+            <description>Freq: 1024–1993, PRI: 10–100, PW: 0.6–2.0</description>
+            <Polygon id="30">
+                <outerBoundaryIs>
+                    <LinearRing id="32">
+                        <coordinates>19.932275407054373,-4.041698002350176,0.0 20.067724592945627,-4.041698002350176,0.0 20.067724592945627,-3.9065628672150408,0.0 19.932275407054373,-3.9065628672150408,0.0 19.932275407054373,-4.041698002350176,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+        <Placemark id="35">
+            <name>new_23</name>
+            <description>Freq: 1035–1964, PRI: 27–97, PW: 0.1–0.5</description>
+            <Polygon id="34">
+                <outerBoundaryIs>
+                    <LinearRing id="36">
+                        <coordinates>19.932275407054373,-3.9699812039312032,0.0 20.067724592945627,-3.9699812039312032,0.0 20.067724592945627,-3.834846068796068,0.0 19.932275407054373,-3.834846068796068,0.0 19.932275407054373,-3.9699812039312032,0.0</coordinates>
+                    </LinearRing>
+                </outerBoundaryIs>
+            </Polygon>
+        </Placemark>
+    </Document>
+</kml>
